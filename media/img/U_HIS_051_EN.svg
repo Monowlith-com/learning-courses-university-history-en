@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" width="960" height="390" role="img" aria-labelledby="title description">
+<title id="title">Mobilisation and reform</title><desc id="description">Demand: Charter and petition → Reform: Law and eligibility → Evidence: Counts and mechanism</desc><rect width="960" height="390" fill="#fff"/><text x="36" y="56" font-family="sans-serif" font-size="30" font-weight="bold" fill="#151b23">Mobilisation and reform</text><path d="M36 82H924" stroke="#a6afb9" stroke-width="2"/>
+<rect x="36" y="114" width="272" height="221" rx="8" fill="#fff" stroke="#647182" stroke-width="2"/><text x="54" y="156" font-family="sans-serif" font-size="23" font-weight="bold" fill="#16334e">Demand</text>
+<text x="54" y="224" font-family="sans-serif" font-size="20" fill="#202830">Charter and petition</text>
+<path d="M312 207h28m-9-8 9 8-9 8" fill="none" stroke="#465367" stroke-width="3"/>
+<rect x="344" y="114" width="272" height="221" rx="8" fill="#fff" stroke="#647182" stroke-width="2"/><text x="362" y="156" font-family="sans-serif" font-size="23" font-weight="bold" fill="#16334e">Reform</text>
+<text x="362" y="224" font-family="sans-serif" font-size="20" fill="#202830">Law and eligibility</text>
+<path d="M620 207h28m-9-8 9 8-9 8" fill="none" stroke="#465367" stroke-width="3"/>
+<rect x="652" y="114" width="272" height="221" rx="8" fill="#fff" stroke="#647182" stroke-width="2"/><text x="670" y="156" font-family="sans-serif" font-size="23" font-weight="bold" fill="#16334e">Evidence</text>
+<text x="670" y="224" font-family="sans-serif" font-size="20" fill="#202830">Counts and mechanism</text>
+</svg>

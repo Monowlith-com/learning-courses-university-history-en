@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-labelledby="title description">
+  <title id="title">Long-distance trade in stages</title>
+  <desc id="description">Production: Identify goods and origin → Transfer: Intermediaries and transshipment → Sale and use: Find context and use</desc>
+  <rect width="960" height="360" fill="#fff"/>
+  <text x="36" y="57" fill="#151b23" font-family="sans-serif" font-size="32" font-weight="bold">Long-distance trade in stages</text>
+  <path d="M36 81H924" stroke="#a6afb9" stroke-width="2"/>
+  <rect x="36" y="115" width="272" height="193" rx="8" fill="#fff" stroke="#647182" stroke-width="2"/>
+  <text x="54" y="152" fill="#16334e" font-family="sans-serif" font-size="25" font-weight="bold">Production</text>
+  <text x="54" y="226" fill="#202830" font-family="sans-serif" font-size="22">Identify goods and</text>
+  <text x="54" y="254" fill="#202830" font-family="sans-serif" font-size="22">origin</text>
+  <path d="M312 207h28m-9-8 9 8-9 8" fill="none" stroke="#465367" stroke-width="3"/>
+  <rect x="344" y="115" width="272" height="193" rx="8" fill="#fff" stroke="#647182" stroke-width="2"/>
+  <text x="362" y="152" fill="#16334e" font-family="sans-serif" font-size="25" font-weight="bold">Transfer</text>
+  <text x="362" y="226" fill="#202830" font-family="sans-serif" font-size="22">Intermediaries and</text>
+  <text x="362" y="254" fill="#202830" font-family="sans-serif" font-size="22">transshipment</text>
+  <path d="M620 207h28m-9-8 9 8-9 8" fill="none" stroke="#465367" stroke-width="3"/>
+  <rect x="652" y="115" width="272" height="193" rx="8" fill="#fff" stroke="#647182" stroke-width="2"/>
+  <text x="670" y="152" fill="#16334e" font-family="sans-serif" font-size="25" font-weight="bold">Sale and use</text>
+  <text x="670" y="226" fill="#202830" font-family="sans-serif" font-size="22">Find context and use</text>
+</svg>

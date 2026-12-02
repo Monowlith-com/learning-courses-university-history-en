@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-labelledby="title description">
+  <title id="title">Ancient political participation</title>
+  <desc id="description">Access: Who may take part? → Procedure: How are votes counted? → Execution: Who carries out decisions?</desc>
+  <rect width="960" height="360" fill="#fff"/>
+  <text x="36" y="57" fill="#151b23" font-family="sans-serif" font-size="32" font-weight="bold">Ancient political participation</text>
+  <path d="M36 81H924" stroke="#a6afb9" stroke-width="2"/>
+  <rect x="36" y="115" width="272" height="193" rx="8" fill="#fff" stroke="#647182" stroke-width="2"/>
+  <text x="54" y="152" fill="#16334e" font-family="sans-serif" font-size="25" font-weight="bold">Access</text>
+  <text x="54" y="226" fill="#202830" font-family="sans-serif" font-size="22">Who may take part?</text>
+  <path d="M312 207h28m-9-8 9 8-9 8" fill="none" stroke="#465367" stroke-width="3"/>
+  <rect x="344" y="115" width="272" height="193" rx="8" fill="#fff" stroke="#647182" stroke-width="2"/>
+  <text x="362" y="152" fill="#16334e" font-family="sans-serif" font-size="25" font-weight="bold">Procedure</text>
+  <text x="362" y="226" fill="#202830" font-family="sans-serif" font-size="22">How are votes counted?</text>
+  <path d="M620 207h28m-9-8 9 8-9 8" fill="none" stroke="#465367" stroke-width="3"/>
+  <rect x="652" y="115" width="272" height="193" rx="8" fill="#fff" stroke="#647182" stroke-width="2"/>
+  <text x="670" y="152" fill="#16334e" font-family="sans-serif" font-size="25" font-weight="bold">Execution</text>
+  <text x="670" y="226" fill="#202830" font-family="sans-serif" font-size="22">Who carries out</text>
+  <text x="670" y="254" fill="#202830" font-family="sans-serif" font-size="22">decisions?</text>
+</svg>

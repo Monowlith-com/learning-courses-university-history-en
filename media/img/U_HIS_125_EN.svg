@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-labelledby="title description">
+<title id="title">Historical map – Validation</title><desc id="description">Historical map: Purpose and scale → Transformation: Distributed control points → Validation: Residuals and limits</desc><rect width="960" height="420" fill="#fff"/><text x="36" y="56" font-family="sans-serif" font-size="28" font-weight="bold" fill="#151b23">Historical map – Validation</text><path d="M36 82H924" stroke="#a6afb9" stroke-width="2"/>
+<rect x="36" y="114" width="272" height="250" rx="8" fill="#fff" stroke="#647182" stroke-width="2"/>
+<text x="52" y="148" font-family="sans-serif" font-size="21" font-weight="bold" fill="#16334e">Historical map</text>
+<text x="52" y="224" font-family="sans-serif" font-size="18" fill="#202830">Purpose and scale</text>
+<path d="M312 207h28m-9-8 9 8-9 8" fill="none" stroke="#465367" stroke-width="3"/>
+<rect x="344" y="114" width="272" height="250" rx="8" fill="#fff" stroke="#647182" stroke-width="2"/>
+<text x="360" y="148" font-family="sans-serif" font-size="21" font-weight="bold" fill="#16334e">Transformation</text>
+<text x="360" y="224" font-family="sans-serif" font-size="18" fill="#202830">Distributed control</text>
+<text x="360" y="247" font-family="sans-serif" font-size="18" fill="#202830">points</text>
+<path d="M620 207h28m-9-8 9 8-9 8" fill="none" stroke="#465367" stroke-width="3"/>
+<rect x="652" y="114" width="272" height="250" rx="8" fill="#fff" stroke="#647182" stroke-width="2"/>
+<text x="668" y="148" font-family="sans-serif" font-size="21" font-weight="bold" fill="#16334e">Validation</text>
+<text x="668" y="224" font-family="sans-serif" font-size="18" fill="#202830">Residuals and limits</text>
+</svg>

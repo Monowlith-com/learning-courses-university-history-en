@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" width="960" height="390" role="img" aria-labelledby="title description">
+  <title id="title">Payment directions in the Dawes system</title>
+  <desc id="description">Foreign credit: Loans as inflows → Germany: Distinguish capital and budget → Reparations: Payments to recipients</desc>
+  <rect width="960" height="390" fill="#fff"/>
+  <text x="36" y="56" fill="#151b23" font-family="sans-serif" font-size="30" font-weight="bold">Payment directions in the Dawes system</text>
+  <path d="M36 82H924" stroke="#a6afb9" stroke-width="2"/>
+  <rect x="36" y="114" width="272" height="221" rx="8" fill="#fff" stroke="#647182" stroke-width="2"/>
+  <text x="54" y="156" fill="#16334e" font-family="sans-serif" font-size="23" font-weight="bold">Foreign credit</text>
+  <text x="54" y="224" fill="#202830" font-family="sans-serif" font-size="21">Loans as inflows</text>
+  <path d="M312 207h28m-9-8 9 8-9 8" fill="none" stroke="#465367" stroke-width="3"/>
+  <rect x="344" y="114" width="272" height="221" rx="8" fill="#fff" stroke="#647182" stroke-width="2"/>
+  <text x="362" y="156" fill="#16334e" font-family="sans-serif" font-size="23" font-weight="bold">Germany</text>
+  <text x="362" y="224" fill="#202830" font-family="sans-serif" font-size="21">Distinguish capital</text>
+  <text x="362" y="251" fill="#202830" font-family="sans-serif" font-size="21">and budget</text>
+  <path d="M620 207h28m-9-8 9 8-9 8" fill="none" stroke="#465367" stroke-width="3"/>
+  <rect x="652" y="114" width="272" height="221" rx="8" fill="#fff" stroke="#647182" stroke-width="2"/>
+  <text x="670" y="156" fill="#16334e" font-family="sans-serif" font-size="23" font-weight="bold">Reparations</text>
+  <text x="670" y="224" fill="#202830" font-family="sans-serif" font-size="21">Payments to recipients</text>
+</svg>
