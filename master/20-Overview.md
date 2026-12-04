@@ -2,9 +2,9 @@
 document_id: "university_history_en:_index"
 series_id: "university_history_en:_index"
 series_part: 2
-document_version: "0.1.10"
+document_version: "0.1.11"
 created: "2026-11-29"
-updated: "2026-12-02"
+updated: "2026-12-04"
 title: "Course overview – History"
 author: "Stephan Kühn"
 document_type: "Course Overview"
@@ -25,7 +25,7 @@ license: "CC BY-NC-SA 4.0 International"
 
 ## Aims, scope and status {#S1}
 
-History for self-study. The course comprises 128 lessons across 24 modules. All planned lessons are available; this overview links the complete course. Expansion covers historical periods, a separate undergraduate project, preparation for original-source work, master’s research seminars and elective routes.
+History for self-study. The course comprises 152 lessons across 30 modules. All planned lessons are available; this overview links the complete course. Expansion covers historical periods, a separate undergraduate project, preparation for original-source work, master’s research seminars and elective routes.
 
 ## Available modules and lessons {#S2}
 
@@ -228,6 +228,48 @@ History for self-study. The course comprises 128 lessons across 24 modules. All 
 - [M24-L3 – Environmental history, evidence and scale](30-M24-L03.md)
 - [M24-L4 – Knowledge, classification and data criticism](30-M24-L04.md)
 - [M24-L5 – Reproducible research data and seminar product](30-M24-L05.md)
+
+### M25 – Auxiliary sciences of history
+
+- [M25-L1 – Dating systems and chronology](30-M25-L01.md)
+- [M25-L2 – Numismatics: coin finds and monetary use](30-M25-L02.md)
+- [M25-L3 – Heraldry and genealogical evidence](30-M25-L03.md)
+- [M25-L4 – Prosopography and personal identities](30-M25-L04.md)
+
+### M26 – Jewish history and culture
+
+- [M26-L1 – Jewish communities in the premodern world](30-M26-L01.md)
+- [M26-L2 – Emancipation and the Jewish Enlightenment](30-M26-L02.md)
+- [M26-L3 – Jewish migration, languages and political diversity](30-M26-L03.md)
+- [M26-L4 – Jewish life after 1945](30-M26-L04.md)
+
+### M27 – Comparative regional history and microhistory
+
+- [M27-L1 – Regional history and historical spaces](30-M27-L01.md)
+- [M27-L2 – Cadastres, maps and property history](30-M27-L02.md)
+- [M27-L3 – Municipal accounts and provisioning](30-M27-L03.md)
+- [M27-L4 – Microhistory and a local case project](30-M27-L04.md)
+
+### M28 – Source competence and research planning
+
+- [M28-L1 – Source languages and translation comparison](30-M28-L01.md)
+- [M28-L2 – Mapping research literature and controversies](30-M28-L02.md)
+- [M28-L3 – Pilot corpus, feasibility and research plan](30-M28-L03.md)
+- [M28-L4 – Peer review and proposal revision](30-M28-L04.md)
+
+### M29 – Cultural and intellectual history
+
+- [M29-L1 – Intellectual history: speech acts and context](30-M29-L01.md)
+- [M29-L2 – Cultural transfer, translation and appropriation](30-M29-L02.md)
+- [M29-L3 – Historical practices and material culture](30-M29-L03.md)
+- [M29-L4 – Reception, canon and competing interpretations](30-M29-L04.md)
+
+### M30 – Digital hermeneutics and data criticism
+
+- [M30-L1 – Digital hermeneutics: sampling and measurement error](30-M30-L01.md)
+- [M30-L2 – Record linkage and uncertainty](30-M30-L02.md)
+- [M30-L3 – Historical networks and survival bias](30-M30-L03.md)
+- [M30-L4 – Reproducible digital research report](30-M30-L04.md)
 
 ## Planned study route {#S3}
 

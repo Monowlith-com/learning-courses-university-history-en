@@ -1,10 +1,10 @@
 ---
 document_id: "university_history_en:quellen"
 series_id: "university_history_en:_index"
-series_part: 132
-document_version: "0.1.10"
+series_part: 156
+document_version: "0.1.12"
 created: "2026-11-29"
-updated: "2026-12-02"
+updated: "2026-12-04"
 title: "Sources – History"
 author: "Stephan Kühn"
 document_type: "Sources"
@@ -156,3 +156,34 @@ Primary sources, institutional documents and scholarly accounts are listed once.
 - [Cooper Hewitt, Smithsonian Design Museum – Guidelines for Image Description](https://www.cooperhewitt.org/cooper-hewitt-guidelines-for-image-description/) · alt text, long description and context · Last accessed: 2026-12-02 · [M22-L4](30-M22-L04.md), [M22-L5](30-M22-L05.md)
 - [Freie Universität Berlin – FAIR-Prinzipien](https://www.fu-berlin.de/sites/forschungsdatenmanagement/glossar/fair-prinzipien.html) · findability, accessibility, interoperability and reusability · Last accessed: 2026-12-02 · [M23-L4](30-M23-L04.md), [M24-L5](30-M24-L05.md)
 - [NOAA – What Are Proxy Data?](https://www.ncei.noaa.gov/news/what-are-proxy-data) · natural climate archives and indirect measurements · Last accessed: 2026-12-02 · [M24-L3](30-M24-L03.md)
+- [LMU München – Chronologie](https://www.hgw.geschichte.uni-muenchen.de/ueber_uns/faecher/chronologie/index.html) · Dating forms, year starts and indiction · Last accessed: 2026-12-04 · [M25-L1](30-M25-L01.md)
+- [LMU München – Regesten Karls des Kahlen](https://www.hgw.geschichte.uni-muenchen.de/forschung/forsch_projekte/karlderkahle/index.html) · Regesta, transmission and bibliography · Last accessed: 2026-12-04 · [M25-L1](30-M25-L01.md), [M28-L1](30-M28-L01.md)
+- [LMU München – Numismatik](https://www.hgw.geschichte.uni-muenchen.de/ueber_uns/faecher/numismatik/index.html) · Coin identification and monetary history · Last accessed: 2026-12-04 · [M25-L2](30-M25-L02.md)
+- [LMU München – Heraldik](https://www.hgw.geschichte.uni-muenchen.de/ueber_uns/faecher/heraldik/index.html) · Coats of arms as historical evidence and interdisciplinary identification · Last accessed: 2026-12-04 · [M25-L3](30-M25-L03.md)
+- [LMU München – Genealogie](https://www.hgw.geschichte.uni-muenchen.de/ueber_uns/faecher/genealogie/index.html) · Kinship, legitimacy and descent · Last accessed: 2026-12-04 · [M25-L3](30-M25-L03.md), [M25-L4](30-M25-L04.md)
+- [Universität Heidelberg – Prosopographie der mittelassyrischen Texte](https://www.ori.uni-heidelberg.de/assyriologie/forschung/) · Personal names and social history · Last accessed: 2026-12-04 · [M25-L4](30-M25-L04.md), [M30-L2](30-M30-L02.md)
+- [UNESCO – ShUM Sites of Speyer, Worms and Mainz](https://whc.unesco.org/en/list/1636/) · Community centres, cemeteries and shared ordinances · Last accessed: 2026-12-04 · [M26-L1](30-M26-L01.md)
+- [bpb – Jüdische Gemeinden in Speyer, Worms, Mainz und Frankfurt a.M.](https://www.bpb.de/themen/zeit-kulturgeschichte/juedischesleben/juedisches-leben-videos/342585/juedische-gemeinden-in-speyer-worms-mainz-und-frankfurt-a-m/) · Community development and persecution · Last accessed: 2026-12-04 · [M26-L1](30-M26-L01.md)
+- [Jüdisches Museum Berlin – Haskala/Aufklärung](https://www.jmberlin.de/thema-haskala-aufklaerung) · Haskalah, educational aims and the relationship between Enlightenment and Jewish tradition · Last accessed: 2026-12-04 · [M26-L2](30-M26-L02.md)
+- [Jüdisches Museum Berlin – „Wir träumten von nichts als Aufklärung“](https://www.jmberlin.de/ausstellung-moses-mendelssohn) · Moses Mendelssohn, emancipation debates and minority rights · Last accessed: 2026-12-04 · [M26-L2](30-M26-L02.md)
+- [Jüdische Geschichte online – Über deutsch(sprachig)-jüdische Diaspora](https://diaspora.juedische-geschichte-online.net/ueber/diaspora) · Migration, group formation, transit and cultural ties · Last accessed: 2026-12-04 · [M26-L3](30-M26-L03.md)
+- [Jüdisches Museum Berlin – Rafael Roth Learning Center](https://www.jmberlin.de/rafael-roth-learning-center-2001-2017) · East European Jewish migration: Germany as transit and destination · Last accessed: 2026-12-04 · [M26-L3](30-M26-L03.md)
+- [Library of Congress – A People at Risk](https://www.loc.gov/classroom-materials/immigration/polish-russian/a-people-at-risk/) · Migration from the Russian Empire, persecution and living conditions · Last accessed: 2026-12-04 · [M26-L3](30-M26-L03.md)
+- [Jüdisches Museum Berlin – In a Foreign Country](https://www.jmberlin.de/en/exhibition-displaced-persons) · DP camps, self-organisation and press · Last accessed: 2026-12-04 · [M26-L4](30-M26-L04.md)
+- [Jüdisches Museum Berlin – Singled Out and Viewed Suspiciously: Jews in the GDR](https://www.jmberlin.de/en/annette-leo-jewish-history-gdr) · Jewish life in East Germany after 1945 · Last accessed: 2026-12-04 · [M26-L4](30-M26-L04.md)
+- [LMU München – Landesgeschichte: Studiengänge](https://www.bg.geschichte.uni-muenchen.de/studium_lehre/studiengaenge/index.html) · Regional source criticism, research fields and concepts (curricular) · Last accessed: 2026-12-04 · [M27-L1](30-M27-L01.md), [M27-L3](30-M27-L03.md), [M27-L4](30-M27-L04.md)
+- [Universität Bamberg – Struktur Bachelor Geschichte](https://www.uni-bamberg.de/ba-hist/struktur/) · Chronological and methodological training (curricular) · Last accessed: 2026-12-04 · [M27-L1](30-M27-L01.md), [M27-L3](30-M27-L03.md)
+- [Bayerische Vermessungsverwaltung – Historische Flurkarten](https://digitalisierung.bayern.de/produkte/karten/hist_flurkarten.html) · Original survey, tax mapping and map collection · Last accessed: 2026-12-04 · [M27-L2](30-M27-L02.md)
+- [Universität Leipzig – Geschichte: Vertiefen, Forschen, Anwenden M.A.](https://www.gkr.uni-leipzig.de/historisches-seminar/studium/b-a-geschichte/course/show/geschichte-vertiefen-forschen-anwenden-m-a) · Research workshop, languages, and cultural and intellectual history (curricular) · Last accessed: 2026-12-04 · [M27-L4](30-M27-L04.md), [M28-L1](30-M28-L01.md), [M28-L2](30-M28-L02.md), [M28-L3](30-M28-L03.md), [M28-L4](30-M28-L04.md), [M29-L1](30-M29-L01.md)
+- [Universität zu Köln – 1-Fach-MA Geschichte](https://phil-fak.uni-koeln.de/studium/master/master-faecher/geschichte/1f-ma-geschichte) · Language proficiency and research profiles (curricular) · Last accessed: 2026-12-04 · [M28-L1](30-M28-L01.md)
+- [Universität Heidelberg – Downloads & Formulare Historisches Seminar](https://www.hist.uni-heidelberg.de/de/studium/downloads-formulare) · Academic writing and research materials · Last accessed: 2026-12-04 · [M28-L2](30-M28-L02.md)
+- [Universität Heidelberg / heiSKILLS – Wissenschaftliches Schreiben in virtuellen Kontexten](https://www.heiskills.uni-heidelberg.de/de/24-wie-laesst-sich-das-wissenschaftliche-schreiben-in-virtuellen-kontexten-begleiten) · Formative writing support and structured peer feedback, section 24 · Last accessed: 2026-12-04 · [M28-L4](30-M28-L04.md)
+- [Universität Heidelberg – Jonas Osnabrügge: Lehre](https://www.sage.uni-heidelberg.de/de/unser-seminar/mitarbeiterinnen-und-mitarbeiter/dr-jonas-osnabruegge) · Reception of antiquity and scholarly reading (teaching offer) · Last accessed: 2026-12-04 · [M29-L1](30-M29-L01.md), [M29-L4](30-M29-L04.md)
+- [Universität Leipzig – Kulturtransfer zwischen Italien und den deutschsprachigen Ländern](https://www.gkr.uni-leipzig.de/historisches-seminar/institut/professuren/neuere-kultur-und-ideengeschichte/tagung-ag-italien) · Mediation, changing function and transregional connections · Last accessed: 2026-12-04 · [M29-L2](30-M29-L02.md)
+- [Universität Bielefeld – Deutsch-französischer Master Geschichte](https://www.uni-bielefeld.de/fakultaeten/geschichtswissenschaft/studium/studiengaenge/biparis/master/) · Social, cultural, architectural and urban history (curricular) · Last accessed: 2026-12-04 · [M29-L3](30-M29-L03.md)
+- [FU Berlin – Studienaufbau Public History](https://www.geschkult.fu-berlin.de/e/fmi/bereiche/phm/studium/Studienaufbau/index.html) · Historical learning, representation and practice (curricular) · Last accessed: 2026-12-04 · [M29-L3](30-M29-L03.md), [M29-L4](30-M29-L04.md)
+- [Universität Trier – Data Literacy](https://www.uni-trier.de/universitaet/fachbereiche-faecher/fachbereich-iii/faecher/geschichte/profil/fachgebiete/internationale-geschichte/forschung/migrationsgeschichte-1) · Historical method and data literacy · Last accessed: 2026-12-04 · [M30-L1](30-M30-L01.md), [M30-L2](30-M30-L02.md), [M30-L4](30-M30-L04.md)
+- [Universität Trier – Digital Public History M.A.](https://www.uni-trier.de/universitaet/fachbereiche-faecher/fachbereich-iii/faecher/geschichte/profil/fachgebiete/internationale-geschichte/forschung/digital-public-history/ma-dph) · Digital hermeneutics and tools (curricular) · Last accessed: 2026-12-04 · [M30-L1](30-M30-L01.md), [M30-L4](30-M30-L04.md)
+- [Programming Historian – Cleaning OCR’d text with Regular Expressions](https://programminghistorian.org/en/lessons/cleaning-ocrd-text-with-regular-expressions) · OCR errors and controlled text cleaning · Last accessed: 2026-12-04 · [M30-L1](30-M30-L01.md)
+- [Programming Historian – From Hermeneutics to Data to Networks](https://programminghistorian.org/en/lessons/creating-network-diagrams-from-historical-sources) · Extracting relationships from historical sources · Last accessed: 2026-12-04 · [M30-L3](30-M30-L03.md), [M30-L4](30-M30-L04.md)
+- [Programming Historian – Temporal Network Analysis with R](https://programminghistorian.org/en/lessons/temporal-network-analysis-with-r) · Time dimension of historical networks · Last accessed: 2026-12-04 · [M30-L3](30-M30-L03.md)

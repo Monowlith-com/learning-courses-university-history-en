@@ -9,8 +9,8 @@ Structured learning course in English.
 ![language](https://img.shields.io/badge/language-EN-blue?style=flat-square)
 ![level](https://img.shields.io/badge/level-university-blue?style=flat-square)
 ![subject](https://img.shields.io/badge/subject-History-blue?style=flat-square)
-![modules](https://img.shields.io/badge/modules-24-blue?style=flat-square)
-![lessons](https://img.shields.io/badge/lessons-128-blue?style=flat-square)
+![modules](https://img.shields.io/badge/modules-30-blue?style=flat-square)
+![lessons](https://img.shields.io/badge/lessons-152-blue?style=flat-square)
 ![license](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-green?style=flat-square)
 ![Last commit](https://img.shields.io/github/last-commit/monowlith-com/learning-courses-university-history-en?style=flat-square)
 
@@ -22,7 +22,7 @@ Structured learning course in English.
 
 ## Overview
 
-This course contains 128 lessons in 24 modules. Study in sequence or use the materials for reference, revision and further study. They do not replace formal education or an accredited qualification.
+This course contains 152 lessons in 30 modules. Study in sequence or use the materials for reference, revision and further study. They do not replace formal education or an accredited qualification.
 
 ## Contents
 
